@@ -1,0 +1,18 @@
+{
+  "source_file": "data/practice_data.csv",
+  "record_count": 24,
+  "fields": [
+    "document_id",
+    "section",
+    "text",
+    "question",
+    "expected_answer"
+  ],
+  "unique_sections": [
+    "Access",
+    "Billing",
+    "Privacy"
+  ],
+  "unique_document_ids": 24,
+  "input_provenance": "User-supplied fictional practice dataset"
+}

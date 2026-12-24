@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Relevant Access passage retrieved; reference answer is 'Use account settings.',Access passage retrieved; answer: Use account settings.,PASS,evidence/demo_results.txt – normal access query; tests/test_retrieval.py
+T02,Missing or empty input,Empty query is rejected with a clear validation error.,ValueError: Query must be a non-empty string.,PASS,tests/test_retrieval.py – test_empty_query_rejected
+T03,Constraint violation,Unsupported query returns no result and abstains.,No result above threshold (0.35); assistant returns not-found abstention.,PASS,evidence/demo_results.txt – Mars weather query; tests/test_retrieval.py
